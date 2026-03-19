@@ -14,12 +14,12 @@ This is a solution to the [Article preview component challenge on Frontend Mento
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./screenshot.png)
 
 ### Links
 
-- Solution URL: (https://your-solution-url.com)
-- Live Site URL: (https://your-live-site-url.com)
+- Solution URL: (https://github.com/adetoadeto/article-preview-component-master.git)
+- Live Site URL: (https://adetoadeto.github.io/article-preview-component-master/)
 
 ## My process
 
